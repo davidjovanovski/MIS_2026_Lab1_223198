@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class AppColors {
-  static const accent = Color(0xFF1E5A3F); // длабоко зелена
+  static const accent = Color(0xFF1E5A3F);
   static const ink = Color(0xFF211B14);
   static const muted = Color(0xFF6B635A);
   static const line = Color(0xFFE6E1DA);
